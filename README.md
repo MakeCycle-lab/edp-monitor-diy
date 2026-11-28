@@ -16,7 +16,7 @@ Modular design, three parts:
 
 **Assembly**: pick your device → open its adapter folder → the adapter's readme tells you which mainboard to use → download production files from the linked Release.
 
-Each folder is self-explanatory from its name: `adapters-<device>-<panel>` for device adapters, `main-board-<board>` for driver boards. Inside a board, one `VERyyMMdd` folder per PCB release date.
+Folder names are self-explanatory: the `adapters-` prefix marks a device adapter, followed by the device and its model name — for example `adapters-ipad3-a1416`, where "iPad 3" is the common name and "A1416" is the model number (other regions may use other A14xx numbers). The part after the prefix has no fixed format; it just tells you what the board is, so another adapter could simply be `adapters-surface-pro4`. The `main-board-` prefix marks a driver board. Inside a board folder, one `VERyyMMdd` folder per PCB release date.
 
 ## Mainboards
 
