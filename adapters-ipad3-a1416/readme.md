@@ -71,9 +71,9 @@ Additionally, 3D-printable enclosures and accessory specifications are included 
 
 ## 📥 Project Downloads
 
-Production files for this adapter:
+Production files for this adapter (VER260108):
 
-[Download a1416 iPad 3/4 adapters (RAR)](https://github.com/MakeCycle-lab/edp-monitor-diy/releases/download/v1.0/a1416-ipad3-adapters-v1.0.rar)
+[Download a1416 iPad 3/4 adapters VER260108 (RAR)](https://github.com/MakeCycle-lab/edp-monitor-diy/releases/download/VER260108/a1416-ipad3-adapters-VER260108.rar)
 
 ---
 
