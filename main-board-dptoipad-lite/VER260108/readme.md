@@ -45,6 +45,6 @@ iPad-series connectors are often symmetrical and can be physically plugged in ba
 [Watch the Tutorial on YouTube](https://youtu.be/SIrAsRxxnzA?si=k5JAVLB_saVsBVGC)
 
 ## Production Files
-Production files for this version are in the `v1.0` Release.
+Production files for **VER260108**:
 
-[Download dptoipad-lite-v1.0.rar (RAR)](https://github.com/MakeCycle-lab/edp-monitor-diy/releases/download/v1.0/dptoipad-lite-v1.0.rar)
+[Download dptoipad-lite VER260108 (RAR)](https://github.com/MakeCycle-lab/edp-monitor-diy/releases/download/v1.0/dptoipad-lite-v1.0.rar)
