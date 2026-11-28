@@ -1,17 +1,27 @@
 # dptoipad-lite: DP to iPad Universal Mainboard (Lite Version)
 
-![dptoipad-lite hardware overview](./dptoipad-lite-01.jpg)
+![dptoipad-lite hardware overview](./VER260108/dptoipad-lite-01.jpg)
 
 The **dptoipad-lite** is a universal mainboard designed to convert DisplayPort (DP) input into a 40-pin FPC output. It utilizes 0603 SMD components, making it relatively easy to solder and ideal for DIY enthusiasts.
 
-To check which models are supported by this mainboard, please refer to the specific device's documentation, where compatible display mainboard models are listed.
+To check which devices are supported by this mainboard, see the adapter folders at the repository root — each adapter's readme lists the mainboard it requires.
 
-To drive a display, the **dptoipad-lite** must be used in conjunction with an FPC ribbon cable and a model-specific display adapter. 
+To drive a display, the **dptoipad-lite** must be used with an FPC ribbon cable and a model-specific display adapter.
 
-### 🛠️ Setup Example (iPad 3 / A1416)
-1.  **Mainboard**: Use the **dptoipad-lite** mainboard.
-2.  **Cable**: Requires a standard **40-pin FPC Ribbon Cable**.
-3.  **Display Adapter**: Use the **iPad 3 Display Adapter** found within the **iPad 3 device folder** in the iPad series adapter collection.
+### Setup Example (iPad 3 / A1416)
+1. **Mainboard**: Use the **dptoipad-lite** mainboard.
+2. **Cable**: Requires a standard **40-pin FPC Ribbon Cable**.
+3. **Display Adapter**: Use [adapters-ipad3-a1416](../adapters-ipad3-a1416/).
+
+---
+
+## Versions
+
+One folder per PCB release date. Production files and downloads for each version are in its own readme.
+
+| Version | PCB Date | Status |
+| :--- | :--- | :--- |
+| **[VER260108](VER260108/)** | 260108 | ✅ Released |
 
 ---
 
@@ -22,7 +32,7 @@ To drive a display, the **dptoipad-lite** must be used in conjunction with an FP
 
 ---
 
-## ⚠️ Important: Reverse Connection Protection
+## Important: Reverse Connection Protection
 iPad-series connectors are often symmetrical and can be physically plugged in backwards. **Installing the connector in the wrong orientation will likely burn out the screen.** To prevent this, I implemented the following protection logic:
 
 1. **Detection Phase**: Upon power-up, the MCU first enables the screen's logic power and waits for the **HPD (Hot Plug Detect)** signal.
@@ -35,7 +45,7 @@ iPad-series connectors are often symmetrical and can be physically plugged in ba
 
 ## Button Operation & UI
 * **Short Press**: System Power ON / OFF.
-* **Long Press (Brightness)**: 
+* **Long Press (Brightness)**:
     * Adjusts brightness from 100% to 0% (or 0% to 100%). The LED flashes when reaching the minimum or maximum limit.
     * Release and long-press again to reverse the adjustment direction.
 * **Auto-Save**: After adjusting brightness, if the new value differs from the previous one, the MCU will wait a moment and then save the value to memory (confirmed by an LED flash).
@@ -49,16 +59,6 @@ iPad-series connectors are often symmetrical and can be physically plugged in ba
 
 ---
 
-## 📥 Project Downloads
-
-Click the link below to download the complete production files for **dptoipad-lite-v1.0**:
-
-[Download dptoipad-lite-v1.0.rar (RAR)](https://github.com/MakeCycle-lab/edp-monitor-diy/releases/download/v1.0/dptoipad-lite-v1.0.rar)
-
----
-
-## 📺 Video Guide
-
-Click the link below to watch the application of the **dptoipad-lite** mainboard in the iPad 3 monitor conversion project:
+## Video Guide
 
 [Watch the Tutorial on YouTube](https://youtu.be/SIrAsRxxnzA?si=k5JAVLB_saVsBVGC)

@@ -25,7 +25,7 @@ This adapter converts the iPad 3/4 screen interface to a 40-pin FPC connector. I
 
 ### Required Mainboards
 Must be paired with a compatible mainboard, such as:
-1. **main-dptoipad-lite** (Find details in the `/00-Main-and-Peripheral-Boards` directory).
+1. **[main-board-dptoipad-lite](../main-board-dptoipad-lite/)** — use [VER260108](../main-board-dptoipad-lite/VER260108/).
 
 ### ⚠️ Installation Warning: Connector Orientation
 The screen must be installed in the direction shown below. **Reversing the connector orientation may result in permanent damage to the display.**
