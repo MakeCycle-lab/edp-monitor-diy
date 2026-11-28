@@ -23,9 +23,11 @@ This directory contains the hardware to adapt iPad 3/4 screens for DIY monitor p
 
 This adapter converts the iPad 3/4 screen interface to a 40-pin FPC connector. It features integrated power control and a backlight boost circuit.
 
-### Required Mainboards
-Must be paired with a compatible mainboard, such as:
-1. **[main-board-dptoipad-lite](../main-board-dptoipad-lite/)** — use [VER260108](../main-board-dptoipad-lite/VER260108/).
+### Compatible Mainboards
+This adapter works with the following mainboard versions:
+1. **main-board-dptoipad-lite** — [VER260108](../main-board-dptoipad-lite/VER260108/).
+
+Each version folder contains the full board documentation, photos and downloads.
 
 ### ⚠️ Installation Warning: Connector Orientation
 The screen must be installed in the direction shown below. **Reversing the connector orientation may result in permanent damage to the display.**
