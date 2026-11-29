@@ -40,7 +40,7 @@ Most iPads come in **Wi-Fi** and **Cellular** variants that share the same scree
 | 2 | **a1458 (iPad 4)** | Same as No. 1 | Same as No. 1 | Same as No. 1 |
 | 3 | **a1474 (iPad Air 1)** | Not Done | Not Done | Not Done |
 | 4 | **a1566 (iPad Air 2)** | Not Done | Not Done | Not Done |
-| 5 | **a2197 (iPad 7)** | Not Done | Not Done | Not Done |
+| 5 | **a2197 (iPad 7)** | Same as No. 1 | Not Done | Not Done |
 | 6 | **a1673 (Pro 9.7)** | Not Done | Not Done | Not Done |
 | 7 | **a1822 (iPad 5)** | Use No. 3's LCD adapter | Use No. 3's touch adapter | Not Done |
 | 8 | **a1893 (iPad 6)** | Use No. 3's LCD adapter | Not Done | Not Done |
