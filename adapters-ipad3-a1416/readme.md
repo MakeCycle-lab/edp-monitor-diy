@@ -1,4 +1,4 @@
-# a1416-ipad3-adapters: iPad 3/4 Display & Touch Solutions
+# ipad3-a1416-adapters: iPad 3/4 Display & Touch Solutions
 
 This directory contains the hardware to adapt iPad 3/4 screens for DIY monitor projects. 
 
