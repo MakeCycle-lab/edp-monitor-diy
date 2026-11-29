@@ -10,14 +10,14 @@ An iPad monitor build typically consists of five parts: a **mainboard**, an **LC
 
 ## Mainboards
 
-| Mainboard | Input → Output | Panel Connection | Versions | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| **[main-board-dptoipad-lite](main-board-dptoipad-lite/)** | DP → eDP (direct) | Any eDP panel via 40-pin FPC adapter (ready-made adapters for salvaged iPad screens) | [VER260108](main-board-dptoipad-lite/VER260108/) | ✅ Released |
-| main-board-dptoipad-pro | DP → eDP (direct) | Any eDP panel via 40-pin FPC adapter | VER260723 | 📄 Docs pending |
-| main-board-ncs8803 | HDMI → eDP | generic eDP panels | — | 🚧 Planned |
-| main-board-cs5801 | HDMI → eDP | generic eDP panels | — | 🚧 Planned |
-| main-board-ldr6023 | USB-C → eDP | generic eDP panels | — | 🚧 Planned |
-| main-board-pd-mcu | USB-C → eDP | generic eDP panels | — | 🚧 Planned |
+| Mainboard | Input → Output | Versions | Status |
+| :--- | :--- | :--- | :--- |
+| main-board-dptoipad-lite | DP → eDP (direct) | [VER260108](main-board-dptoipad-lite/VER260108/) | ✅ Released |
+| main-board-dptoipad-pro | DP → eDP (direct) | VER260723 | 📄 Docs pending |
+| main-board-ncs8803 | HDMI → eDP | — | 🚧 Planned |
+| main-board-cs5801 | HDMI → eDP | — | 🚧 Planned |
+| main-board-ldr6023 | USB-C → eDP | — | 🚧 Planned |
+| main-board-pd-mcu | USB-C → eDP | — | 🚧 Planned |
 
 ## Touch Controllers
 
