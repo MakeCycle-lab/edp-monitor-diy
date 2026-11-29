@@ -10,14 +10,19 @@ An iPad monitor build typically consists of five parts: a **mainboard**, an **LC
 
 ## Mainboards
 
-| Mainboard | Input → Output | Versions |
-| :--- | :--- | :--- |
-| main-board-dptoipad-lite | DP → eDP (direct) | [VER260108](main-board-dptoipad-lite/VER260108/) |
-| main-board-dptoipad-pro | DP → eDP (direct) | VER260723 |
-| main-board-ncs8803 | HDMI → eDP | — |
-| main-board-cs5801 | HDMI → eDP | — |
-| main-board-ldr6023 | USB-C → eDP | — |
-| main-board-pd-mcu | USB-C → eDP | — |
+<table width="100%">
+  <thead>
+    <tr><th>Mainboard</th><th>Input → Output</th><th>Completed Versions</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>main-board-dptoipad-lite</td><td>DP → eDP (direct)</td><td><a href="main-board-dptoipad-lite/VER260108/">VER260108</a></td></tr>
+    <tr><td>main-board-dptoipad-pro</td><td>DP → eDP (direct)</td><td>VER260723</td></tr>
+    <tr><td>main-board-ncs8803</td><td>HDMI → eDP</td><td>—</td></tr>
+    <tr><td>main-board-cs5801</td><td>HDMI → eDP</td><td>—</td></tr>
+    <tr><td>main-board-ldr6023</td><td>USB-C → eDP</td><td>—</td></tr>
+    <tr><td>main-board-pd-mcu</td><td>USB-C → eDP</td><td>—</td></tr>
+  </tbody>
+</table>
 
 ## Touch Controllers
 
