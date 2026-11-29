@@ -4,11 +4,11 @@ This directory contains the hardware to adapt iPad 3/4 screens for DIY monitor p
 
 ## 🖼️ Build Showcase
 
-![Build 1](./Build1.jpg)
+![Build 1](./ipad3-a1416-build-01.jpg)
 
-![Build 2](./Build2.jpg)
+![Build 2](./ipad3-a1416-build-02.jpg)
 
-![Build 3](./Build3.jpg)
+![Build 3](./ipad3-a1416-build-03.jpg)
 
 **Compatible Models:**
 * iPad 3 (A1416, and cellular versions)
@@ -17,9 +17,9 @@ This directory contains the hardware to adapt iPad 3/4 screens for DIY monitor p
 ---
 
 ## 📺 Part 1: Display Adapter
-**a1416-ipad3-display-adapter**
+**lcd-ipad3-a1416**
 
-![Display Adapter Overview](./a1416-ipad3-display-adapter-01.jpg)
+![Display Adapter Overview](./lcd-ipad3-a1416-01.jpg)
 
 This adapter converts the iPad 3/4 screen interface to a 40-pin FPC connector. It features integrated power control and a backlight boost circuit.
 
@@ -32,14 +32,14 @@ Each version folder contains the full board documentation, photos and downloads.
 ### ⚠️ Installation Warning: Connector Orientation
 The screen must be installed in the direction shown below. **Reversing the connector orientation may result in permanent damage to the display.**
 
-![Installation Orientation](./a1416-ipad3-display-adapter-02.jpg)
+![Installation Orientation](./lcd-ipad3-a1416-02.jpg)
 
 ---
 
 ## 👆 Part 2: Touch Adapter (I2C)
-**a1416-ipad3-touch-adapter**
+**touch-ipad3-a1416**
 
-![Touch Adapter Overview](./a1416-ipad3-touch-adapter-01.jpg)
+![Touch Adapter Overview](./touch-ipad3-a1416-01.jpg)
 
 This adapter converts the iPad 3/4 touchscreen matrix into a standard 6-pin I2C output, based on the **Goodix GT9110** chip.
 
@@ -60,9 +60,9 @@ The **GT9110** chip must be initialized before its first use:
 4.  **Finalize**: The adapter is now ready for I2C use. For USB touch, refer to the CH554 folder for USB firmware.
 
 ### Connection Guide
-![Touchscreen Connection](./a1416-ipad3-touch-adapter-02.jpg)
+![Touchscreen Connection](./touch-ipad3-a1416-02.jpg)
 
-![Touch System Setup](./a1416-ipad3-touch-adapter-03.jpg)
+![Touch System Setup](./touch-ipad3-a1416-03.jpg)
 
 ---
 
