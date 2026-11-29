@@ -4,7 +4,7 @@ Everything you need to bring an **eDP panel** back to life — driver boards + d
 
 All iPad screens are eDP panels (directly compatible with a DisplayPort signal), so this repository also covers turning salvaged iPad screens into external monitors.
 
-An iPad monitor build typically consists of five parts: a **mainboard**, an **LCD adapter**, a **touch adapter**, a **touch controller**, and a **case**. The mainboard is reusable across devices, while the LCD adapter and touch adapter are the device-specific connector parts — one set per device. The touch controller is optional and shared across all mainboards, and the case design ships with each adapter package.
+An iPad monitor build typically consists of five parts: a **mainboard**, an **LCD adapter**, a **touch adapter**, a **touch controller**, and a **case**. The mainboard is reusable across devices, while the LCD adapter, touch adapter and case are the device-specific parts — one set per device, and the case is typically device-private. The touch controller is optional and shared across all mainboards, and the case design ships with each adapter package.
 
 **Assembly**: pick your device → open its adapter folder → the adapter's readme tells you which mainboard to use → download production files from the linked Release.
 
@@ -25,7 +25,7 @@ The touch controller is **optional** and **shared across all mainboards**. Contr
 
 ## iPad Adapters
 
-The **LCD adapter** and **touch adapter** are the device-specific connector parts — each iPad model uses its own set. The table below shows the design completion status of the **LCD adapter**, **touch adapter** and **complete monitor** for each iPad model.
+The **LCD adapter**, **touch adapter** and **case** are the device-specific parts — one set per device, and the case is typically device-private. The table below shows the design completion status of the **LCD adapter**, **touch adapter** and **complete monitor** for each iPad model.
 
 Most iPads come in **Wi-Fi** and **Cellular** variants that share the same screen and touch hardware. Look up the **AXXXX** number on the back of your device and use the table below to find the matching adapter.
 
