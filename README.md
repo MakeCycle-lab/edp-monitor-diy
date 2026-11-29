@@ -44,20 +44,20 @@ Most iPads come in **Wi-Fi** and **Cellular** variants that share the same scree
 
 | Your Model | Lcd Adapter | Touch Adapter |
 | :--- | :--- | :--- |
-| **a1416 (iPad 3)** | adapters-ipad3-a1416 | adapters-ipad3-a1416 |
-| **a1458 (iPad 4)** | adapters-ipad3-a1416 | adapters-ipad3-a1416 |
-| **a1474 (iPad Air 1)** | adapters-ipad-air1-a1474 | In Development |
-| **a1566 (iPad Air 2)** | adapters-ipad-air2-a1566 | In Development |
-| **a2197 (iPad 7)** | adapters-ipad7-a2197 | In Development |
-| **a1673 (Pro 9.7)** | adapters-ipadpro97-a1673 | In Development |
-| **a1489 (mini 2)** | adapters-ipadmini2-a1489 | In Development |
-| **a1538 (mini 4)** | adapters-ipadmini4-a1538 | In Development |
-| **a2133 (mini 5)** | adapters-ipadmini5-a2133 | In Development |
-| **a1822 (iPad 5)** | adapters-ipad-air1-a1474 | adapters-ipad-air1-a1474 |
-| **a1893 (iPad 6)** | adapters-ipad-air1-a1474 | In Development |
-| **a2270 (iPad 8)** | adapters-ipad-air1-a1474 | adapters-ipad7-a2197 |
-| **a2602 (iPad 9)** | adapters-ipad-air1-a1474 | adapters-ipad7-a2197 |
-| **a1599 (mini 3)** | adapters-ipadmini2-a1489 | adapters-ipadmini2-a1489 |
+| **a1416 (iPad 3)** | lcd-ipad3-a1416 | touch-ipad3-a1416 |
+| **a1458 (iPad 4)** | lcd-ipad3-a1416 | touch-ipad3-a1416 |
+| **a1474 (iPad Air 1)** | lcd-ipad-air1-a1474 | In Development |
+| **a1566 (iPad Air 2)** | lcd-ipad-air2-a1566 | In Development |
+| **a2197 (iPad 7)** | lcd-ipad7-a2197 | In Development |
+| **a1673 (Pro 9.7)** | lcd-ipadpro97-a1673 | In Development |
+| **a1489 (mini 2)** | lcd-ipadmini2-a1489 | In Development |
+| **a1538 (mini 4)** | lcd-ipadmini4-a1538 | In Development |
+| **a2133 (mini 5)** | lcd-ipadmini5-a2133 | In Development |
+| **a1822 (iPad 5)** | lcd-ipad-air1-a1474 | touch-ipad-air1-a1474 |
+| **a1893 (iPad 6)** | lcd-ipad-air1-a1474 | In Development |
+| **a2270 (iPad 8)** | lcd-ipad-air1-a1474 | touch-ipad7-a2197 |
+| **a2602 (iPad 9)** | lcd-ipad-air1-a1474 | touch-ipad7-a2197 |
+| **a1599 (mini 3)** | lcd-ipadmini2-a1489 | touch-ipadmini2-a1489 |
 
 > **ℹ️ Whether a panel lights up is decided by the source ↔ panel handshake, not by this table.**
 > eDP *is* DisplayPort. Whether a given source can drive a given panel depends on the link negotiation between them — specifically whether the source accepts the panel's **EDID** (including EDID forwarded through a converter chip). The adapters listed above exist because devices like iPads use a **non-standard panel connector** — they solve the connector problem, not source compatibility.
