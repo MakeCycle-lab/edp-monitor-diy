@@ -50,14 +50,14 @@ Most iPads come in **Wi-Fi** and **Cellular** variants that share the same scree
 | **a1566 (iPad Air 2)** | lcd-ipad-air2-a1566 | In Development |
 | **a2197 (iPad 7)** | lcd-ipad7-a2197 | In Development |
 | **a1673 (Pro 9.7)** | lcd-ipad-pro9.7-a1673 | In Development |
-| **a1489 (mini 2)** | lcd-ipad-mini2-a1489 | In Development |
-| **a1538 (mini 4)** | lcd-ipad-mini4-a1538 | In Development |
-| **a2133 (mini 5)** | lcd-ipad-mini5-a2133 | In Development |
 | **a1822 (iPad 5)** | lcd-ipad-air1-a1474 | touch-ipad-air1-a1474 |
 | **a1893 (iPad 6)** | lcd-ipad-air1-a1474 | In Development |
 | **a2270 (iPad 8)** | lcd-ipad-air1-a1474 | touch-ipad7-a2197 |
 | **a2602 (iPad 9)** | lcd-ipad-air1-a1474 | touch-ipad7-a2197 |
+| **a1489 (mini 2)** | lcd-ipad-mini2-a1489 | In Development |
 | **a1599 (mini 3)** | lcd-ipad-mini2-a1489 | touch-ipad-mini2-a1489 |
+| **a1538 (mini 4)** | lcd-ipad-mini4-a1538 | In Development |
+| **a2133 (mini 5)** | lcd-ipad-mini5-a2133 | In Development |
 
 > **ℹ️ Whether a panel lights up is decided by the source ↔ panel handshake, not by this table.**
 > eDP *is* DisplayPort. Whether a given source can drive a given panel depends on the link negotiation between them — specifically whether the source accepts the panel's **EDID** (including EDID forwarded through a converter chip). The adapters listed above exist because devices like iPads use a **non-standard panel connector** — they solve the connector problem, not source compatibility.
