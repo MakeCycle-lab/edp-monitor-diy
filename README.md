@@ -29,35 +29,26 @@ Modular design, three parts:
 
 ## iPad Adapters
 
-| Adapter | Device | Status |
-| :--- | :--- | :--- |
-| **[adapters-ipad3-a1416](adapters-ipad3-a1416/)** | iPad 3 / iPad 4 | ✅ Released |
-| adapters-ipad-air1-a1474 | iPad Air 1 / iPad 5 / iPad 6 / iPad 8 / iPad 9 | 📄 In Development |
-| adapters-ipad-air2-a1566 | iPad Air 2 | 📄 In Development |
-| adapters-ipad7-a2197 | iPad 7 | 📄 In Development |
-| adapters-ipad-pro9.7-a1673 | iPad Pro 9.7 | 📄 In Development |
-| adapters-ipad-mini2-a1489 | iPad mini 2 / mini 3 | 📄 In Development |
-| adapters-ipad-mini4-a1538 | iPad mini 4 | 📄 In Development |
-| adapters-ipad-mini5-a2133 | iPad mini 5 | 📄 In Development |
+An iPad monitor build typically consists of five parts: a **mainboard**, an **LCD adapter**, a **touch adapter**, a **touch controller**, and a **case**. The table below shows the design completion status of the **LCD adapter**, **touch adapter** and **complete monitor** for each iPad model.
 
 Most iPads come in **Wi-Fi** and **Cellular** variants that share the same screen and touch hardware. Look up the **AXXXX** number on the back of your device and use the table below to find the matching adapter.
 
-| Your Model | Lcd Adapter | Touch Adapter |
-| :--- | :--- | :--- |
-| **a1416 (iPad 3)** | lcd-ipad3-a1416 | touch-ipad3-a1416 |
-| **a1458 (iPad 4)** | lcd-ipad3-a1416 | touch-ipad3-a1416 |
-| **a1474 (iPad Air 1)** | lcd-ipad-air1-a1474 | In Development |
-| **a1566 (iPad Air 2)** | lcd-ipad-air2-a1566 | In Development |
-| **a2197 (iPad 7)** | lcd-ipad7-a2197 | In Development |
-| **a1673 (Pro 9.7)** | lcd-ipad-pro9.7-a1673 | In Development |
-| **a1822 (iPad 5)** | lcd-ipad-air1-a1474 | touch-ipad-air1-a1474 |
-| **a1893 (iPad 6)** | lcd-ipad-air1-a1474 | In Development |
-| **a2270 (iPad 8)** | lcd-ipad-air1-a1474 | touch-ipad7-a2197 |
-| **a2602 (iPad 9)** | lcd-ipad-air1-a1474 | touch-ipad7-a2197 |
-| **a1489 (mini 2)** | lcd-ipad-mini2-a1489 | In Development |
-| **a1599 (mini 3)** | lcd-ipad-mini2-a1489 | touch-ipad-mini2-a1489 |
-| **a1538 (mini 4)** | lcd-ipad-mini4-a1538 | In Development |
-| **a2133 (mini 5)** | lcd-ipad-mini5-a2133 | In Development |
+| # | Your Model | Lcd Adapter | Touch Adapter | Complete Monitor |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | **a1416 (iPad 3)** | Done | Done | Done |
+| 2 | **a1458 (iPad 4)** | Same as No. 1 | Same as No. 1 | Done |
+| 3 | **a1474 (iPad Air 1)** | In Development | In Development | In Development |
+| 4 | **a1566 (iPad Air 2)** | In Development | In Development | In Development |
+| 5 | **a2197 (iPad 7)** | In Development | In Development | In Development |
+| 6 | **a1673 (Pro 9.7)** | In Development | In Development | In Development |
+| 7 | **a1822 (iPad 5)** | Use No. 3's LCD adapter | Use No. 3's touch adapter | In Development |
+| 8 | **a1893 (iPad 6)** | Use No. 3's LCD adapter | In Development | In Development |
+| 9 | **a2270 (iPad 8)** | Use No. 3's LCD adapter | Use No. 5's touch adapter | In Development |
+| 10 | **a2602 (iPad 9)** | Use No. 3's LCD adapter | Use No. 5's touch adapter | In Development |
+| 11 | **a1489 (mini 2)** | In Development | In Development | In Development |
+| 12 | **a1599 (mini 3)** | Use No. 11's LCD adapter | Use No. 11's touch adapter | In Development |
+| 13 | **a1538 (mini 4)** | In Development | In Development | In Development |
+| 14 | **a2133 (mini 5)** | In Development | In Development | In Development |
 
 > **ℹ️ Whether a panel lights up is decided by the source ↔ panel handshake, not by this table.**
 > eDP *is* DisplayPort. Whether a given source can drive a given panel depends on the link negotiation between them — specifically whether the source accepts the panel's **EDID** (including EDID forwarded through a converter chip). The adapters listed above exist because devices like iPads use a **non-standard panel connector** — they solve the connector problem, not source compatibility.
