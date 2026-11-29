@@ -4,15 +4,7 @@ Everything you need to bring an **eDP panel** back to life — driver boards + d
 
 All iPad screens are eDP panels (directly compatible with a DisplayPort signal), so this repository also covers turning salvaged iPad screens into external monitors.
 
-## How It Works
-
-Modular design, three parts:
-
-| Part | Role | Where |
-| :--- | :--- | :--- |
-| **Mainboard** | The reusable driver board (video in → eDP out) | This repo, top level (`main-board-*`) |
-| **Device Adapter** | The board-specific connector part for a device | This repo, top level (`adapters-*`) |
-| **Touch Controller** | Optional, shared across all mainboards | [touch-controllers](https://github.com/MakeCycle-lab/touch-controllers) repo |
+An iPad monitor build typically consists of five parts: a **mainboard**, an **LCD adapter**, a **touch adapter**, a **touch controller**, and a **case**. The mainboard is reusable across devices, while the LCD adapter and touch adapter are the device-specific connector parts — one set per device. The touch controller is optional and shared across all mainboards, and the case design ships with each adapter package.
 
 **Assembly**: pick your device → open its adapter folder → the adapter's readme tells you which mainboard to use → download production files from the linked Release.
 
@@ -21,22 +13,26 @@ Modular design, three parts:
 | Mainboard | Input → Output | Panel Connection | Versions | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | **[main-board-dptoipad-lite](main-board-dptoipad-lite/)** | DP → eDP (direct) | Any eDP panel via 40-pin FPC adapter (ready-made adapters for salvaged iPad screens) | [VER260108](main-board-dptoipad-lite/VER260108/) | ✅ Released |
-| **main-board-dptoipad-pro** | DP → eDP (direct) | Any eDP panel via 40-pin FPC adapter | VER260723 | 📄 Docs pending |
-| **main-board-ncs8803** | HDMI → eDP | generic eDP panels | — | 🚧 Planned |
-| **main-board-cs5801** | HDMI → eDP | generic eDP panels | — | 🚧 Planned |
-| **main-board-ldr6023** | USB-C → eDP | generic eDP panels | — | 🚧 Planned |
-| **main-board-pd-mcu** | USB-C → eDP | generic eDP panels | — | 🚧 Planned |
+| main-board-dptoipad-pro | DP → eDP (direct) | Any eDP panel via 40-pin FPC adapter | VER260723 | 📄 Docs pending |
+| main-board-ncs8803 | HDMI → eDP | generic eDP panels | — | 🚧 Planned |
+| main-board-cs5801 | HDMI → eDP | generic eDP panels | — | 🚧 Planned |
+| main-board-ldr6023 | USB-C → eDP | generic eDP panels | — | 🚧 Planned |
+| main-board-pd-mcu | USB-C → eDP | generic eDP panels | — | 🚧 Planned |
+
+## Touch Controllers
+
+The touch controller is **optional** and **shared across all mainboards**. Controller designs live in the [touch-controllers](https://github.com/MakeCycle-lab/touch-controllers) repo.
 
 ## iPad Adapters
 
-An iPad monitor build typically consists of five parts: a **mainboard**, an **LCD adapter**, a **touch adapter**, a **touch controller**, and a **case**. The table below shows the design completion status of the **LCD adapter**, **touch adapter** and **complete monitor** for each iPad model.
+The **LCD adapter** and **touch adapter** are the device-specific connector parts — each iPad model uses its own set. The table below shows the design completion status of the **LCD adapter**, **touch adapter** and **complete monitor** for each iPad model.
 
 Most iPads come in **Wi-Fi** and **Cellular** variants that share the same screen and touch hardware. Look up the **AXXXX** number on the back of your device and use the table below to find the matching adapter.
 
 | # | Your Model | Lcd Adapter | Touch Adapter | Complete Monitor |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | **a1416 (iPad 3)** | Done | Done | Done |
-| 2 | **a1458 (iPad 4)** | Same as No. 1 | Same as No. 1 | Done |
+| 2 | **a1458 (iPad 4)** | Same as No. 1 | Same as No. 1 | Same as No. 1 |
 | 3 | **a1474 (iPad Air 1)** | In Development | In Development | In Development |
 | 4 | **a1566 (iPad Air 2)** | In Development | In Development | In Development |
 | 5 | **a2197 (iPad 7)** | In Development | In Development | In Development |
