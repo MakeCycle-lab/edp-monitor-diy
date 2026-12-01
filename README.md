@@ -1,5 +1,24 @@
 # eDP Monitor DIY
 
+## Device repositories — start here
+
+Each device (or group of compatible devices) has its own repository with the schematic, PCB, Gerber, BOM, controller files and build photos. Pick your model:
+
+| Device | Original touchscreen | Repository |
+| :--- | :--- | :--- |
+| iPad 2 | Yes | [ipad2-diy-touchscreen-monitor](https://github.com/MakeCycle-lab/ipad2-diy-touchscreen-monitor) |
+| iPad 3 / iPad 4 | Yes | [ipad3-ipad4-diy-touchscreen-monitor](https://github.com/MakeCycle-lab/ipad3-ipad4-diy-touchscreen-monitor) |
+| iPad Air 1 / iPad 5 | Yes | [ipad-air1-ipad5-diy-touchscreen-monitor](https://github.com/MakeCycle-lab/ipad-air1-ipad5-diy-touchscreen-monitor) |
+| iPad Air 2 | Yes | [ipad-air2-diy-touchscreen-monitor](https://github.com/MakeCycle-lab/ipad-air2-diy-touchscreen-monitor) |
+| iPad mini 2 / iPad mini 3 | Yes | [ipad-mini2-mini3-diy-touchscreen-monitor](https://github.com/MakeCycle-lab/ipad-mini2-mini3-diy-touchscreen-monitor) |
+| iPad mini 4 | Yes | [ipad-mini4-diy-touchscreen-monitor](https://github.com/MakeCycle-lab/ipad-mini4-diy-touchscreen-monitor) |
+| iPad 7 / iPad 8 / iPad 9 | Yes | [ipad7-ipad8-ipad9-diy-touchscreen-monitor](https://github.com/MakeCycle-lab/ipad7-ipad8-ipad9-diy-touchscreen-monitor) |
+| iPad 6 | Display only | [ipad6-diy-monitor](https://github.com/MakeCycle-lab/ipad6-diy-monitor) |
+| iPad mini 5 | Display only | [ipad-mini5-diy-monitor](https://github.com/MakeCycle-lab/ipad-mini5-diy-monitor) |
+| iPad Pro 9.7 (A1673) | Display only | [ipad-pro9.7-diy-monitor](https://github.com/MakeCycle-lab/ipad-pro9.7-diy-monitor) |
+
+Shared boards (mainboard, touch controller) will be linked here once their repositories are set up. The sections below describe the original all-in-one layout and are kept for reference.
+
 Everything you need to bring an **eDP panel** back to life — driver boards + device adapters.
 
 All iPad screens are eDP panels (directly compatible with a DisplayPort signal), so this repository also covers turning salvaged iPad screens into external monitors.
