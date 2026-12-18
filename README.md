@@ -27,18 +27,8 @@ Each device (or group of compatible devices) has its own repository with the sch
 
 Touch-controller repositories will be linked here once they are set up.
 
-## About the build — modular by design
+## How to build the monitor
 
-A build is assembled from five interchangeable modules:
-
-| Module | Role | Shared or device-specific |
-| :--- | :--- | :--- |
-| **Mainboard** | Video input → eDP output; DP, HDMI and USB-C input variants exist | Shared — pairs with any matching sub-boards |
-| **Display sub-board** | Adapts a specific panel connector (e.g. an iPad FPC) to the mainboard | Device-specific |
-| **Touch sub-board** | Routes the panel's touch lines to the touch controller | Device-specific |
-| **Touch controller** | Turns the panel's touch data into standard USB HID input | Optional; shared across mainboards |
-| **Case** | Mechanical housing for a specific device | Device-specific |
-
-How to build the monitor: read the readme of your device's repository to find the mainboards and touch controllers compatible with your model, then assemble the build with the device's sub-boards and case.
+Read the readme of your device's repository to find the mainboards and touch controllers compatible with your model, then assemble the build with the device's sub-boards and case.
 
 Each device repository contains the files for its own display and touch sub-boards. Note that for some future devices the touch controller and the display sub-board may be merged into a single combined board.
