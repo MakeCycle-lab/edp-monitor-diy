@@ -39,6 +39,6 @@ A build is assembled from five interchangeable modules:
 | **Touch controller** | Turns the panel's touch data into standard USB HID input | Optional; shared across mainboards |
 | **Case** | Mechanical housing for a specific device | Device-specific |
 
-The mainboard and the device-specific parts are normally interchangeable: any mainboard — whether it takes DP, HDMI or USB-C input — can be paired with the display and touch sub-boards made for a given device, and the same sub-boards can be reused with a different mainboard later. Choose the mainboard that matches your video source, choose the sub-boards that match your panel, and combine them.
+The mainboard and the device-specific parts are normally interchangeable: any mainboard — whether it takes DP, HDMI or USB-C input — can be paired with the display and touch sub-boards made for a given device, and the same sub-boards can be reused with a different mainboard later. To pick a mainboard for a device, see the "Available mainboards" section in that device's repository.
 
 Each device repository contains the files for its own display and touch sub-boards. Note that for some future devices the touch controller and the display sub-board may be merged into a single combined board.
