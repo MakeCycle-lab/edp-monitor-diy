@@ -21,11 +21,24 @@ Each device (or group of compatible devices) has its own repository with the sch
 
 ## Shared boards
 
-Mainboard and touch-controller repositories will be linked here once they are set up.
+| Board | Role | Repository |
+| :--- | :--- | :--- |
+| Mainboard (DP → eDP) | Drives any eDP panel through device display sub-boards, with touch support | [mainboard-dptoipad-pro](https://github.com/MakeCycle-lab/mainboard-dptoipad-pro) |
 
-## About the build
+Touch-controller repositories will be linked here once they are set up.
 
-An iPad monitor build has five parts: a **mainboard**, an **LCD adapter**, a **touch adapter**, a **touch controller** and a **case**. The mainboard is reusable across devices; the LCD adapter, touch adapter and case are device-specific. The touch controller is optional and shared across mainboards. Each device repository contains the files for its own LCD and touch adapter.
+## About the build — modular by design
 
-> **ℹ️ Whether a panel lights up depends on the source ↔ panel handshake, not on this map.**
-> eDP *is* DisplayPort. Whether a source can drive a panel depends on link negotiation — specifically whether the source accepts the panel's **EDID** (including EDID forwarded through a converter chip). The adapters exist because iPads use a non-standard panel connector: they solve the connector problem, not source compatibility.
+A build is assembled from five interchangeable modules:
+
+| Module | Role | Shared or device-specific |
+| :--- | :--- | :--- |
+| **Mainboard** | Video input → eDP output; DP, HDMI and USB-C input variants exist | Shared — pairs with any matching sub-boards |
+| **Display sub-board** | Adapts a specific panel connector (e.g. an iPad FPC) to the mainboard | Device-specific |
+| **Touch sub-board** | Routes the panel's touch lines to the touch controller | Device-specific |
+| **Touch controller** | Turns the panel's touch data into standard USB HID input | Optional; shared across mainboards |
+| **Case** | Mechanical housing for a specific device | Device-specific |
+
+The mainboard and the device-specific parts are normally interchangeable: any mainboard — whether it takes DP, HDMI or USB-C input — can be paired with the display and touch sub-boards made for a given device, and the same sub-boards can be reused with a different mainboard later. Choose the mainboard that matches your video source, choose the sub-boards that match your panel, and combine them.
+
+Each device repository contains the files for its own display and touch sub-boards. Note that for some future devices the touch controller and the display sub-board may be merged into a single combined board.
